@@ -8,4 +8,4 @@ The topics of this wiki will range from networking, problem-solving, cloud etc..
 
 ## Table of Contents
 
-i) [LeetCode Problems][https://github.com/simsd/simsd/wiki/LeetCode-Questions]
+i) [Leetcode Problems](https://github.com/simsd/simsd/wiki/LeetCode-Questions)
